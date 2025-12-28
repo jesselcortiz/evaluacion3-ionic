@@ -1,0 +1,7 @@
+{
+  "name": "evaluacion3",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

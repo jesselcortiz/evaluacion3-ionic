@@ -1,0 +1,20 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Lista de Tareas</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-item>
+    <ion-input placeholder="Nueva tarea" [(ngModel)]="newTask"></ion-input>
+    <ion-button (click)="addTask()">Agregar</ion-button>
+  </ion-item>
+
+  <ion-card *ngFor="let task of todoService.tasks; let i = index">
+    <ion-card-content>
+      <p>{{ task.text }}</p>
+      <p>Lat: {{ task.lat }} - Lng: {{ task.lng }}</p>
+      <ion-button color="danger" (click)="deleteTask(i)">Eliminar</ion-button>
+    </ion-card-content>
+  </ion-card>
+</ion-content>
